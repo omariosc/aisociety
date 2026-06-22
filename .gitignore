@@ -1,0 +1,18 @@
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+build/
+dist/
+.DS_Store
+
+# Large data / model weights stripped from this archive
+*.h5
+*.onnx
+*.pth
+*.pt
+*.ckpt
+
+# Keep the small exported demo model that is part of the project
+!classifying-lung-disease/Exported Model/keras_model.h5
