@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: >-
+  University of Leeds AI Society workshop archive
+message: 'If you use this work, please cite it as below.'
+type: software
+authors:
+  - given-names: Omar
+    family-names: Choudhry
+    affiliation: School of Computing, University of Leeds
+    website: 'https://omarchoudhry.co.uk'
+repository-code: 'https://github.com/omariosc/aisoc-workshops'
+url: 'https://github.com/omariosc/aisoc-workshops'
+abstract: >-
+  Teaching materials from the University of Leeds AI Society workshop series, Semester 2 2024/25, alongside an applied lung-disease image classification project. Jupyter notebooks, slides and documentation for an introductory machine-learning curriculum aimed at students without a specialist background.
+keywords:
+  - teaching
+  - machine-learning
+  - workshops
+  - jupyter
+  - ai-education
+  - university-of-leeds
+license: MIT

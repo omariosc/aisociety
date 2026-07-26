@@ -4,6 +4,12 @@ This repository consolidates **University of Leeds AI Society (AISoc)** material
 and related projects into a single archive. It brings together the society's
 teaching workshops and an associated applied machine-learning project.
 
+![Society](https://img.shields.io/badge/Society-University%20of%20Leeds%20AI%20Society-1f4e79?style=flat-square)
+![Format](https://img.shields.io/badge/Format-Jupyter%20notebooks-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Term](https://img.shields.io/badge/Term-Semester%202,%202024/25-0057B8?style=flat-square)
+![Type](https://img.shields.io/badge/Type-snapshot%20archive-lightgrey?style=flat-square)
+[![Licence](https://img.shields.io/badge/Licence-MIT-green?style=flat-square)](LICENSE)
+
 ## Contents
 
 | Folder | Description |
